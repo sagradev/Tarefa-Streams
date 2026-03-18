@@ -25,18 +25,11 @@ public class Main {
         pessoas.add(partes[0].trim() + "," + partes[1].trim());
     }
 
-    List<String> homens = pessoas.stream()
-            .filter(p -> p.split(",")[1].equalsIgnoreCase("M"))
-            .map(p-> p.split(",")[0].trim())
-            .toList();
 
     List<String> mulheres = pessoas.stream()
             .filter(p -> p.split(",")[1].equalsIgnoreCase("F"))
             .map(p-> p.split(",")[0].trim())
             .toList();
-
-    System.out.println("\n **** Homens ****");
-    homens.forEach(System.out::println);
 
     System.out.println("\n **** Mulheres ****");
     mulheres.forEach(System.out::println);
